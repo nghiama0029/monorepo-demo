@@ -14,7 +14,7 @@ Trước khi code bất kỳ thứ gì, AI **PHẢI** thực hiện quy trình b
 
 ### Bước 1.1: Load Learnings liên quan
 
-1. Đọc danh sách các file trong `.agent/learnings/` để tìm các file liên quan đến feature/chức năng của task hiện tại (ví dụ: `saving.md`, `gold.api.md`).
+1. Đọc danh sách các file trong `.agent/learnings/` để tìm các file liên quan đến feature/chức năng của task hiện tại (ví dụ: `saving-v2.md`, `gold-trading.md`).
 2. Đọc file `.agent/rules/load-learnings.md` để nắm rõ chuẩn cấu hình lint/formatting ESLint của Frontend.
 3. Chỉ đọc nội dung các file learnings liên quan đó để áp dụng.
 4. Tóm tắt ngắn: "Đã load X learnings liên quan đến task này: [danh sách file]".
@@ -85,37 +85,14 @@ Sau khi task hoàn thành và verify thành công, AI **PHẢI** hỏi:
 > "Task hoàn thành. Bạn có muốn lưu learnings từ task này không? (Có/Không)"
 
 - Nếu **Không** → Kết thúc workflow.
-- Nếu **Có** → Tiếp tục Bước 3.2.
+- Nếu **Có** → Thực hiện workflow lưu học tập tự động theo `.agent/workflows/ai-learning.md`.
 
-### Bước 3.2: Trích xuất Learnings
+### Bước 3.2: Thực hiện lưu học tập tự động
+Tuân thủ đầy đủ quy trình trích xuất và merge learnings vào file chức năng tương ứng tại `.agent/learnings/[feature-name].md` (ví dụ: `gold-trading.md`, `saving-v2.md`, `api-architecture.md`, `state-management.md`, `styling-layout.md`).
 
-AI phân tích toàn bộ conversation trong task này và trích xuất thông tin có giá trị tái sử dụng, phân loại vào các nhóm:
-
-| File | Loại nội dung | Ví dụ |
-|---|---|---|
-| `patterns.md` | Coding patterns, conventions, cách dùng API/library | "SharedPrefs dùng pattern X cho biểu diễn số" |
-| `architecture.md` | Quyết định kiến trúc, tại sao chọn approach A thay vì B | "Dùng Zustand selectors thay vì destructure để tránh re-render" |
-| `bugs-solutions.md` | Lỗi đã gặp, root cause, cách fix | "Lỗi logic khi update gold.api → Cần map đúng interface BaseResponseProps" |
-| `howto.md` | Quy trình step-by-step để thực hiện một việc cụ thể | "Cách tạo mới một trang đầu tư: 1. Thêm router... 2. Tạo components..." |
-
-### Bước 3.3: Ghi vào file
-
-- **Luôn dùng append mode** — KHÔNG BAO GIỜ ghi đè nội dung cũ.
-- Mỗi entry theo format chuẩn:
-
-```markdown
----
-
-### [Tiêu đề ngắn gọn]
-- **Ngày**: YYYY-MM-DD
-- **Task**: [Mô tả task gốc]
-- **Chi tiết**:
-  [Nội dung learning — ngắn gọn, tập trung vào giá trị tái sử dụng]
-- **Files liên quan**: `src/apis/gold.api.ts`, `src/pages/gold/index.tsx`
-```
-
-- Mỗi entry tối đa **150 từ** — chỉ giữ những gì thực sự cần thiết.
-- Báo kết quả: "Đã lưu X entries vào: [danh sách file]".
+- Mỗi entry theo cấu trúc định nghĩa trong `.agent/workflows/ai-learning.md` (phân chia rõ các mục Architecture, Bugs & Solutions, How-To, Patterns).
+- Files liên quan sử dụng đường dẫn đầy đủ dạng Monorepo (ví dụ: `packages/shared-core/src/api/gold.api.ts`, `apps/host-app/src/pages/Chat.tsx`).
+- Báo kết quả theo đúng định dạng được chỉ định tại Bước 4 của `ai-learning.md`.
 
 ---
 

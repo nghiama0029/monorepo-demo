@@ -64,7 +64,7 @@ AI quét toàn bộ conversation và phân loại thông tin có giá trị tái
 ### [Tiêu đề]
 - **Ngày**: YYYY-MM-DD
 - **Chi tiết**: [Nội dung — ngắn gọn, tập trung vào giá trị tái sử dụng]
-- **Files liên quan**: `src/pages/gold/index.tsx`
+- **Files liên quan**: `apps/host-app/src/pages/gold/index.tsx`
 
 ---
 
@@ -75,7 +75,7 @@ AI quét toàn bộ conversation và phân loại thông tin có giá trị tái
 - **Vấn đề**: [Mô tả bug]
 - **Root cause**: [Nguyên nhân gốc]
 - **Fix**: [Cách fix]
-- **Files liên quan**: `src/apis/gold.api.ts`
+- **Files liên quan**: `packages/shared-core/src/api/gold.api.ts`
 
 ---
 
@@ -86,7 +86,7 @@ AI quét toàn bộ conversation và phân loại thông tin có giá trị tái
 - **Bước thực hiện**:
   1. Step 1
   2. Step 2
-- **Files liên quan**: `src/router/routes.tsx`
+- **Files liên quan**: `apps/host-app/src/App.tsx`
 
 ---
 
@@ -99,7 +99,7 @@ AI quét toàn bộ conversation và phân loại thông tin có giá trị tái
   ```tsx
   // code snippet
   ```
-- **Files liên quan**: `src/stores/auth.store.ts`
+- **Files liên quan**: `packages/shared-core/src/store/useAuthStore.ts`
 ```
 
 ### Nếu file ĐÃ tồn tại → Merge thông minh:

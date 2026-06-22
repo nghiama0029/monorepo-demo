@@ -43,5 +43,5 @@ Agent PHẢI tuân thủ các quy tắc cấu hình ESLint của Frontend để 
 * **Extends:** `eslint:recommended`, `plugin:@typescript-eslint/recommended`, `plugin:react-hooks/recommended`
 * **Các quy tắc chi tiết:**
   * `react-refresh/only-export-components`: `warn` với `{ allowConstantExport: true }` (Chỉ cảnh báo khi export các thành phần khác ngoài component, cho phép export hằng số).
-  * `@typescript-eslint/no-explicit-any`: `off` (Cho phép sử dụng `any`).
+  * `@typescript-eslint/no-explicit-any`: `['error', { ignoreRestArgs: true }]` (Báo lỗi khi sử dụng `any`, ngoại trừ tham số rest).
   * `@typescript-eslint/no-unused-vars`: `warn` (Chỉ cảnh báo biến không sử dụng), **bỏ qua** các biến bắt đầu bằng dấu gạch dưới `_` (Ví dụ: `const { id: _, ...data } = item;`). Cấu hình chi tiết: `{ argsIgnorePattern: '^_', varsIgnorePattern: '^_', caughtErrorsIgnorePattern: '^_' }`.
