@@ -1,0 +1,15 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "logout": "Log Out",
+    "login": "Log In",
+    "send": "Send",
+    "placeholder_message": "Type a message..."
+  },
+  "home": {
+    "title": "Smart Finance v2.0",
+    "subtitle": "Smart Financial Management System",
+    "recording": "Listening...",
+    "rec": "● REC"
+  }
+}

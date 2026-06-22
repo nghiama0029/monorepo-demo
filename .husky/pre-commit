@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+echo "\n🎙️ Are you sure about that? 😎"
+sleep 1
+
+npx lint-staged && yarn lint

@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+
+:root {
+  /* Fonts */
+  --font-primary-family: 'FZ Poppins', sans-serif;
+  --font-space-mono-family: 'Space Mono', monospace;
+
+  /* Color Variables - Defaults (can be dynamically overridden at runtime) */
+  --color-black-primary-val: #1b2831;
+  --color-black-secondary-val: #435056;
+  --color-black-third-val: #192d39;
+  
+  --color-gray-primary-val: #6c7d97;
+  --color-gray-secondary-val: #a9b7bc;
+  --color-gray-third-val: #8b929c;
+
+  --color-yellow-primary-val: #ffe148;
+  --color-yellow-secondary-val: #fffbe8;
+  --color-yellow-third-val: #ffda1a;
+
+  --color-red-primary-val: #f85454;
+  --color-red-secondary-val: #feebeb;
+
+  --color-green-primary-val: #0cb446;
+  
+  --color-blue-primary-val: #141ed2;
+  --color-blue-secondary-val: #051996;
+
+  --color-orange-primary-val: #ffb042;
+  
+  --color-white-primary-val: #ecf5fa;
+  --color-white-secondary-val: #fafafa;
+}
+
+/* Theme definition utilizing CSS Variables for dynamic configuration */
+@theme {
+  --font-primary: var(--font-primary-family);
+  --font-space-mono: var(--font-space-mono-family);
+
+  --color-black-primary: var(--color-black-primary-val);
+  --color-black-secondary: var(--color-black-secondary-val);
+  --color-black-third: var(--color-black-third-val);
+
+  --color-gray-primary: var(--color-gray-primary-val);
+  --color-gray-secondary: var(--color-gray-secondary-val);
+  --color-gray-third: var(--color-gray-third-val);
+
+  --color-yellow-primary: var(--color-yellow-primary-val);
+  --color-yellow-secondary: var(--color-yellow-secondary-val);
+  --color-yellow-third: var(--color-yellow-third-val);
+
+  --color-red-primary: var(--color-red-primary-val);
+  --color-red-secondary: var(--color-red-secondary-val);
+
+  --color-green-primary: var(--color-green-primary-val);
+
+  --color-blue-primary: var(--color-blue-primary-val);
+  --color-blue-secondary: var(--color-blue-secondary-val);
+
+  --color-orange-primary: var(--color-orange-primary-val);
+
+  --color-white-primary: var(--color-white-primary-val);
+  --color-white-secondary: var(--color-white-secondary-val);
+}

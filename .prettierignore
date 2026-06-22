@@ -1,0 +1,6 @@
+/dist
+/coverage
+/.nx/cache
+/.nx/workspace-data
+.turbo
+node_modules

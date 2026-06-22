@@ -1,0 +1,15 @@
+{
+  "common": {
+    "welcome": "Chào mừng",
+    "logout": "Đăng xuất",
+    "login": "Đăng nhập",
+    "send": "Gửi",
+    "placeholder_message": "Nhập tin nhắn..."
+  },
+  "home": {
+    "title": "Smart Finance v2.0",
+    "subtitle": "Hệ thống quản lý tài chính thông minh",
+    "recording": "Đang lắng nghe...",
+    "rec": "● REC"
+  }
+}
